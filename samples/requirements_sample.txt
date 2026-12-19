@@ -1,0 +1,10 @@
+# Sample requirements.txt for PackageGuard dependency analysis demo
+# PackageGuard NEVER installs packages from uploaded files.
+
+requests==2.32.3
+pydantic>=2.7.0
+python-dotenv
+reqeusts==2.31.0
+numppy==1.26.4
+colourama>=0.4.6
+git+https://example.invalid/user/unverified-tool.git@main
