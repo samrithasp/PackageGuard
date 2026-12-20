@@ -349,6 +349,9 @@ def _init_session_state() -> None:
     if "active_scan" not in st.session_state:
         st.session_state["active_scan"] = None
     if "nav_page" not in st.session_state:
+        st.session_state["nav_page"] = "Dashboard"
+        
+        
     
 
 
