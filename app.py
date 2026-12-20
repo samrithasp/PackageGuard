@@ -805,7 +805,7 @@ def page_upload() -> None:
                 else:
                     res = run_scan(proj_name, valid_pys, valid_reqs, initial_warnings=intake_warnings)
                     _execute_and_store_scan(res)
-                    st.session_state["nav_page"] = "Dashboard"
+                    
                     st.rerun()
 
     with tab_zip:
